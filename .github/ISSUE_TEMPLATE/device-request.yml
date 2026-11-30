@@ -1,0 +1,48 @@
+name: Device Support Request / 新设备适配申请
+description: Request Bluetooth protocol support for a toy or wearable / 申请适配新的蓝牙玩具或心率设备
+title: "[Device Request] "
+labels: ["device-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交前请先在 App 中尝试扫描连接，或在 [在线兼容设备列表](https://aitoy.funnysaltyfish.fun/device-compatibility) 中确认是否已支持。
+        请勿在此公开粘贴你的 `userToken`。
+  - type: input
+    id: brand
+    attributes:
+      label: 品牌 / Brand
+      placeholder: 例如：谜姬、KissToy、SVAKOM、We-Vibe
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: 型号名称 / Model Name
+      placeholder: 例如：BOBO 口红、自由鸟 Pro
+    validations:
+      required: true
+  - type: input
+    id: official_app
+    attributes:
+      label: 官方配套 App / Official App
+      placeholder: 例如：暮瑟、魅语、小怪兽、Lovense Remote
+    validations:
+      required: false
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 你的使用平台 / Platform
+      options:
+        - Android
+        - iOS
+        - Windows
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 补充信息（支持的功能、扫描到的蓝牙名等） / Additional Details
+      placeholder: 例如：支持震动+吮吸，扫描到的蓝牙名称为 XXX
+    validations:
+      required: false

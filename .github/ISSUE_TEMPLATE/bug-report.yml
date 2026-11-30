@@ -1,0 +1,39 @@
+name: Bug Report / 问题反馈
+description: Report a connection, control, or MCP issue / 反馈设备连接、控制或 MCP 接入问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        建议先使用 [在线故障排查向导](https://aitoy.funnysaltyfish.fun/help/fix) 定位问题。
+        **安全提醒：切勿在公开 Issue 中填写你的 `userToken`！**
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 平台 / Platform
+      options:
+        - Android
+        - iOS
+        - Windows
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 设备品牌与型号 / Device Brand & Model
+    validations:
+      required: true
+  - type: input
+    id: ai_client
+    attributes:
+      label: 使用的 AI 客户端 / AI Client (if MCP related)
+      placeholder: 例如：Claude / ChatGPT / Grok / RikkaHub / Cherry Studio
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述与复现步骤 / Description & Steps to Reproduce
+    validations:
+      required: true

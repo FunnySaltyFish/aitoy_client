@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "ai-toy-bridge": {
+      "type": "http",
+      "url": "https://aitoy.funnysaltyfish.top/mcp",
+      "headers": {
+        "X-User-Token": "YOUR_USER_TOKEN"
+      }
+    }
+  }
+}

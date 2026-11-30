@@ -1,0 +1,785 @@
+{
+  "source": {
+    "zh": "https://aitoy.funnysaltyfish.fun/api/device-compatibility",
+    "en": "https://aitoy.funnysaltyfish.top/api/device-compatibility?locale=en"
+  },
+  "updatedAtMs": 1795870797393,
+  "confirmedCount": 142,
+  "theoreticalCount": 10,
+  "zh": {
+    "confirmedGroups": [
+      {
+        "brand": "谜姬/安可尼",
+        "devices": [
+          "药丸跳蛋",
+          "布丁喵",
+          "安可尼 0010",
+          "TQJ-D",
+          "春日 fafa",
+          "亲逗震动版（魅语 App，设备码 104004）",
+          "青逗伸缩版（醉清风 App，蓝牙）",
+          "含羞报春",
+          "喵趣蛋",
+          "喵喜",
+          "小黄油",
+          "笔芯",
+          "潮吹炮王（暮瑟 App，设备码 3498/YH-001）",
+          "小红心 2.0",
+          "喵里有甜",
+          "Roselex/DSJM",
+          "樱花电击乳夹",
+          "喵喵棒吮吸器（ANKNI MMB SX）",
+          "云顶啵啵（ANKNI YDBB）"
+        ]
+      },
+      {
+        "brand": "礼物猫",
+        "devices": [
+          "大人铃",
+          "翘尾鱼",
+          "恬潮 VP757A",
+          "夹欣",
+          "啵啵琴",
+          "HiBa",
+          "野行 Pro",
+          "奔奔兔 VX737B",
+          "CA594B",
+          "CX492B",
+          "HX029A",
+          "VX607P"
+        ]
+      },
+      {
+        "brand": "小怪兽",
+        "devices": [
+          "魔吻（需要 8001 挑战认证）",
+          "小怪兽二代",
+          "After Kiss G2-AI"
+        ]
+      },
+      {
+        "brand": "加乐谷",
+        "devices": [
+          "小狐狸",
+          "桃心",
+          "萌小兔（设备码入口）",
+          "呼之欲兔 Pro Max B207",
+          "珍妮电击 B223",
+          "萌小兔 B234"
+        ]
+      },
+      {
+        "brand": "Cachito",
+        "devices": [
+          "失控 2（专属入口）",
+          "失控 3（专属入口）",
+          "失控 3.5（蓝牙连接）",
+          "失控 4（专属入口）",
+          "大秀 3（专属入口）",
+          "漫步者 Pro",
+          "MB Pro",
+          "普通偷欢（专属入口）",
+          "偷欢 Mini（专属入口）",
+          "偷欢 Pro（专属入口）",
+          "探春（专属入口）"
+        ]
+      },
+      {
+        "brand": "KissToy",
+        "devices": [
+          "太正鲸",
+          "迷路（吮吸）",
+          "迷路（入体）",
+          "口红 BOBO",
+          "秒潮 Polly Pro",
+          "BOBO",
+          "嘟嘟糖",
+          "Polly 5",
+          "突突二代",
+          "Polly Max"
+        ]
+      },
+      {
+        "brand": "We-Vibe",
+        "devices": [
+          "Sync Lite"
+        ]
+      },
+      {
+        "brand": "司沃康",
+        "devices": [
+          "承欢 ST419",
+          "分欣 Plus",
+          "分欣 3 代（AI 版）",
+          "分欣 App 版",
+          "分欣 5 代 AI 版",
+          "分欣 6 Ultra",
+          "相姬",
+          "青媞",
+          "口口甜 ST462A",
+          "啵啵鸟 SX119B",
+          "小花生 STN01A",
+          "漫拨 HA252B",
+          "盒欢 SP570A",
+          "嘻嘻滴",
+          "吸雀",
+          "吻雀 Pro SX765B",
+          "吻雀 Pro SX765D",
+          "Jordan",
+          "GABI 嘉比",
+          "啵啵珠 ST420A",
+          "塞尔达 Pro SX139E",
+          "青提 SX589A",
+          "啾啾雀 HS141B",
+          "SX007G",
+          "探探鲸",
+          "SX589B",
+          "桃桃豚 SX176A",
+          "Sam Neo",
+          "QH-SX007E"
+        ]
+      },
+      {
+        "brand": "久爱",
+        "devices": [
+          "水母"
+        ]
+      },
+      {
+        "brand": "羞羞哒",
+        "devices": [
+          "小蓝鲸",
+          "糯糯棒",
+          "糯糯棒 mini",
+          "小恶魔",
+          "漫游穿戴 Plus"
+        ]
+      },
+      {
+        "brand": "愉兔",
+        "devices": [
+          "扶摇",
+          "扶潮"
+        ]
+      },
+      {
+        "brand": "嗨豆豹",
+        "devices": [
+          "已验证"
+        ]
+      },
+      {
+        "brand": "杰士邦",
+        "devices": [
+          "双头跳蛋",
+          "CandyMax",
+          "穿戴跳蛋",
+          "Master 四喷吹"
+        ]
+      },
+      {
+        "brand": "一颗青杏",
+        "devices": [
+          "飞羽",
+          "XW49 千羽（吮吸和微电流）"
+        ]
+      },
+      {
+        "brand": "funf",
+        "devices": [
+          "啵啵贝 Pro",
+          "啵啵贝 1.0"
+        ]
+      },
+      {
+        "brand": "享要",
+        "devices": [
+          "口口舱",
+          "口口舱 Pro",
+          "粉噗",
+          "海狸",
+          "啵吸猫"
+        ]
+      },
+      {
+        "brand": "popocat",
+        "devices": [
+          "猫猫头"
+        ]
+      },
+      {
+        "brand": "悦动",
+        "devices": [
+          "乳夹",
+          "无线悦动乳夹",
+          "樱花电击乳夹"
+        ]
+      },
+      {
+        "brand": "Lovense",
+        "devices": [
+          "Gravity",
+          "Lush 4",
+          "Domi"
+        ]
+      },
+      {
+        "brand": "感觉盒子",
+        "devices": [
+          "星球"
+        ]
+      },
+      {
+        "brand": "轻喃",
+        "devices": [
+          "轻喃 10",
+          "轻喃 20"
+        ]
+      },
+      {
+        "brand": "暮瑟",
+        "devices": [
+          "枕趣速巢（设备码 0230）",
+          "小桔（设备码 3158）",
+          "设备码 4180",
+          "自由鸟 Pro（设备码 8417）",
+          "设备码 9157",
+          "WIKISH 小萌兽（设备码 8331）"
+        ]
+      },
+      {
+        "brand": "漫尤",
+        "devices": [
+          "GO 咪",
+          "叠浪 mini",
+          "叠浪 PRO",
+          "魅我 X"
+        ]
+      },
+      {
+        "brand": "夜樱",
+        "devices": [
+          "狂想曲 YY665"
+        ]
+      },
+      {
+        "brand": "ZEMALIA",
+        "devices": [
+          "ZX650A"
+        ]
+      },
+      {
+        "brand": "Satisfyer",
+        "devices": [
+          "Pro 2 Gen 3"
+        ]
+      },
+      {
+        "brand": "MASOLIN",
+        "devices": [
+          "小纤蛋（广播控制）"
+        ]
+      },
+      {
+        "brand": "TTAI",
+        "devices": [
+          "深触"
+        ]
+      },
+      {
+        "brand": "姬欲",
+        "devices": [
+          "花间吻"
+        ]
+      },
+      {
+        "brand": "UPKO 小海螺",
+        "devices": []
+      },
+      {
+        "brand": "魅动",
+        "devices": [
+          "迷梦精灵 Nyx",
+          "Flamingo Max"
+        ]
+      }
+    ],
+    "wearableGroups": [
+      {
+        "brand": "小米",
+        "devices": [
+          "小米手环 9 系列及以上（已验证 9、9 Pro、10、10 Pro、11）"
+        ]
+      },
+      {
+        "brand": "红米",
+        "devices": [
+          "Watch 5"
+        ]
+      },
+      {
+        "brand": "华为",
+        "devices": [
+          "华为手环 9",
+          "WATCH 6",
+          "WATCH D",
+          "fit 4"
+        ]
+      },
+      {
+        "brand": "Vivo（通过Vivo健康）",
+        "devices": [
+          "Vivo WATCH GT"
+        ]
+      },
+      {
+        "brand": "荣耀",
+        "devices": [
+          "荣耀手环 11 标准版",
+          "11 Pro"
+        ]
+      },
+      {
+        "brand": "其他",
+        "devices": [
+          "上述仅列出部分",
+          "支持标准“心率广播”功能的设备均可"
+        ]
+      }
+    ],
+    "theoreticalGroups": [
+      {
+        "brand": "Buttplug / Intiface",
+        "devices": [
+          "[https://buttplug.io/stpihkal/](https://buttplug.io/stpihkal/)"
+        ]
+      },
+      {
+        "brand": "已有适配，等待更多反馈",
+        "devices": []
+      },
+      {
+        "brand": "感觉盒子 紫月、芋泥啵啵",
+        "devices": []
+      },
+      {
+        "brand": "福袋、轻喃 9 / 16 / 17 / 18 / 19",
+        "devices": []
+      },
+      {
+        "brand": "享要 速泡、含豆",
+        "devices": []
+      },
+      {
+        "brand": "UEROS U-WEAREGG、UEROS U-WEAREGGS、UEROS U-NEXUS、UEROS U-CLAW、UEROS U-SADDLE、UEROS",
+        "devices": []
+      },
+      {
+        "brand": "漫尤 追音",
+        "devices": []
+      },
+      {
+        "brand": "VIOTEC V217、VIOTEC V232",
+        "devices": []
+      },
+      {
+        "brand": "Galaku 八爪鱼二代 B235",
+        "devices": []
+      },
+      {
+        "brand": "上述品牌其他设备",
+        "devices": [
+          "欢迎报告成功案例"
+        ]
+      }
+    ]
+  },
+  "en": {
+    "confirmedGroups": [
+      {
+        "brand": "MizzZee / Ankni",
+        "devices": [
+          "Pill Vibrator (药丸跳蛋)",
+          "Pudding Cat (布丁喵)",
+          "0010",
+          "TQJ-D",
+          "Spring Fafa (春日 fafa)",
+          "Qindou Vibrating Edition (亲逗震动版); Meiyu app; device code 104004",
+          "Qingdou Thrusting Edition (青逗伸缩版); Zuiqingfeng app; Bluetooth",
+          "Shy Primrose (含羞报春)",
+          "Playful Cat Egg (喵趣蛋)",
+          "Meow Joy (喵喜)",
+          "Little Butter (小黄油)",
+          "Pen Refill (笔芯)",
+          "Thrusting Cannon (潮吹炮王); Muse app; device code 3498/YH-001",
+          "Little Red Heart 2.0 (小红心 2.0)",
+          "Sweet Meow (喵里有甜)",
+          "Roselex/DSJM",
+          "Cherry Blossom E-Stim Nipple Clamps (樱花电击乳夹)",
+          "ANKNI MMB SX (喵喵棒吮吸器)",
+          "ANKNI YDBB (云顶啵啵)"
+        ]
+      },
+      {
+        "brand": "BeYourLover",
+        "devices": [
+          "Grown-up Bell (大人铃)",
+          "Upturned-Tail Fish (翘尾鱼)",
+          "VP757A",
+          "Jiaxin (夹欣)",
+          "Bobo Harp (啵啵琴)",
+          "HiBa",
+          "Wild Walk Pro (野行 Pro)",
+          "VX737B",
+          "CA594B",
+          "CX492B",
+          "HX029A",
+          "VX607P"
+        ]
+      },
+      {
+        "brand": "Monster Pub",
+        "devices": [
+          "Magic Kiss (requires 8001 challenge authentication)",
+          "Monster Pub 2",
+          "After Kiss G2-AI"
+        ]
+      },
+      {
+        "brand": "GALAKU",
+        "devices": [
+          "Little Fox (小狐狸)",
+          "Peach Heart (桃心)",
+          "Little Bunny (萌小兔); use the device-code connection option",
+          "B207",
+          "B223",
+          "B234"
+        ]
+      },
+      {
+        "brand": "Cachito",
+        "devices": [
+          "ShiKong 2 (use the dedicated connection option)",
+          "ShiKong 3 (use the dedicated connection option)",
+          "ShiKong 3.5 (Bluetooth connection)",
+          "ShiKong 4 (use the dedicated connection option)",
+          "DaXiu 3.0 (use the dedicated connection option)",
+          "Manbuzhe Pro (漫步者 Pro)",
+          "MB Pro",
+          "Touhuan Standard (普通偷欢); use the dedicated connection option",
+          "Touhuan Mini (use the dedicated connection option)",
+          "Touhuan Pro (偷欢 Pro); use the dedicated connection option",
+          "Tanchun (探春); use the dedicated connection option"
+        ]
+      },
+      {
+        "brand": "KissToy",
+        "devices": [
+          "Taizheng Whale (太正鲸)",
+          "Milu (迷路); suction",
+          "Milu (迷路); insertable",
+          "BOBO Lipstick (口红 BOBO)",
+          "Polly Pro (秒潮 Polly Pro)",
+          "BOBO",
+          "Dudu Candy (嘟嘟糖)",
+          "Polly 5",
+          "Tutu Gen 2 (突突二代)",
+          "Polly Max"
+        ]
+      },
+      {
+        "brand": "We-Vibe",
+        "devices": [
+          "Sync Lite"
+        ]
+      },
+      {
+        "brand": "SVAKOM",
+        "devices": [
+          "ST419",
+          "Fenxin Plus (分欣 Plus)",
+          "Fenxin Gen 3 (分欣 3 代); AI version",
+          "Fenxin App Edition (分欣 App 版)",
+          "Fenxin Gen 5 AI Edition (分欣 5 代 AI 版)",
+          "Fenxin 6 Ultra (分欣 6 Ultra)",
+          "Xiangji (相姬)",
+          "Qingti (青媞)",
+          "ST462A",
+          "SX119B",
+          "STN01A",
+          "HA252B",
+          "SP570A",
+          "Xixidi (嘻嘻滴)",
+          "Suction Bird (吸雀)",
+          "SX765B",
+          "SX765D",
+          "Jordan",
+          "GABI",
+          "ST420A",
+          "SX139E",
+          "SX589A",
+          "HS141B",
+          "SX007G",
+          "Exploring Whale (探探鲸)",
+          "SX589B",
+          "SX176A",
+          "Sam Neo",
+          "QH-SX007E"
+        ]
+      },
+      {
+        "brand": "Jiuai (久爱)",
+        "devices": [
+          "Jellyfish (水母)"
+        ]
+      },
+      {
+        "brand": "Xiuxiuda (羞羞哒)",
+        "devices": [
+          "Little Blue Whale (小蓝鲸)",
+          "Nuonuo Wand (糯糯棒)",
+          "Nuonuo Wand Mini (糯糯棒 mini)",
+          "Little Devil (小恶魔)",
+          "Roaming Wearable Plus (漫游穿戴 Plus)"
+        ]
+      },
+      {
+        "brand": "Yutu (愉兔)",
+        "devices": [
+          "Fuyao (扶摇)",
+          "Fuchao (扶潮)"
+        ]
+      },
+      {
+        "brand": "Haidoubao (嗨豆豹)",
+        "devices": [
+          "Verified"
+        ]
+      },
+      {
+        "brand": "JISSBON",
+        "devices": [
+          "Dual-Head Vibrator (双头跳蛋)",
+          "CandyMax",
+          "Fancy Wearable Vibrating Egg (穿戴跳蛋)",
+          "Master (Master 四喷吹)"
+        ]
+      },
+      {
+        "brand": "Yike Qingxing (一颗青杏)",
+        "devices": [
+          "Flying Feather (飞羽)",
+          "XW49; suction and microcurrent"
+        ]
+      },
+      {
+        "brand": "funf",
+        "devices": [
+          "Bobobei Pro (啵啵贝 Pro)",
+          "Bobobei 1.0 (啵啵贝 1.0)"
+        ]
+      },
+      {
+        "brand": "Xiangyao (享要)",
+        "devices": [
+          "Koukou Chamber (口口舱)",
+          "Koukou Chamber Pro (口口舱 Pro)",
+          "Powder Puff (粉噗)",
+          "Beaver (海狸)",
+          "Bobo Suction Cat (啵吸猫)"
+        ]
+      },
+      {
+        "brand": "popocat",
+        "devices": [
+          "Cat Head (猫猫头)"
+        ]
+      },
+      {
+        "brand": "Yuedong (悦动)",
+        "devices": [
+          "Nipple Clamps (乳夹)",
+          "Wireless Yuedong Nipple Clamps (无线悦动乳夹)",
+          "Cherry Blossom E-Stim Nipple Clamps (樱花电击乳夹)"
+        ]
+      },
+      {
+        "brand": "Lovense",
+        "devices": [
+          "Gravity",
+          "Lush 4",
+          "Domi"
+        ]
+      },
+      {
+        "brand": "Ganjue Hezi (感觉盒子)",
+        "devices": [
+          "Planet (星球)"
+        ]
+      },
+      {
+        "brand": "QINGNAN",
+        "devices": [
+          "QINGNAN #10",
+          "QINGNAN #20"
+        ]
+      },
+      {
+        "brand": "Muse (暮瑟)",
+        "devices": [
+          "Zhenqu Suchao (枕趣速巢); device code 0230",
+          "Xiaoju (小桔); device code 3158",
+          "Device code 4180",
+          "Free Bird Pro (自由鸟 Pro); device code 8417",
+          "Device code 9157",
+          "WIKISH Little Monster (小萌兽); device code 8331"
+        ]
+      },
+      {
+        "brand": "MONEU",
+        "devices": [
+          "GO Mi (GO 咪)",
+          "Dielang Mini (叠浪 mini)",
+          "Dielang PRO (叠浪 PRO)",
+          "Meiwo X (魅我 X)"
+        ]
+      },
+      {
+        "brand": "YEAIN (夜樱)",
+        "devices": [
+          "Rhapsody YY665 (狂想曲)"
+        ]
+      },
+      {
+        "brand": "ZEMALIA",
+        "devices": [
+          "ZX650A"
+        ]
+      },
+      {
+        "brand": "Satisfyer",
+        "devices": [
+          "Pro 2 Gen 3"
+        ]
+      },
+      {
+        "brand": "MASOLIN",
+        "devices": [
+          "Little Slim Egg (小纤蛋); advertising control"
+        ]
+      },
+      {
+        "brand": "TTAI",
+        "devices": [
+          "Deep Touch (深触)"
+        ]
+      },
+      {
+        "brand": "Jiyu (姬欲)",
+        "devices": [
+          "Blossom Kiss (花间吻)"
+        ]
+      },
+      {
+        "brand": "UPKO Little Conch (小海螺)",
+        "devices": []
+      },
+      {
+        "brand": "Magic Motion",
+        "devices": [
+          "Nyx (迷梦精灵)",
+          "Flamingo Max"
+        ]
+      }
+    ],
+    "wearableGroups": [
+      {
+        "brand": "Xiaomi",
+        "devices": [
+          "Xiaomi Smart Band 9 series and later (verified: 9, 9 Pro, 10, 10 Pro and 11)"
+        ]
+      },
+      {
+        "brand": "Redmi",
+        "devices": [
+          "Watch 5"
+        ]
+      },
+      {
+        "brand": "Huawei",
+        "devices": [
+          "Huawei Band 9",
+          "WATCH 6",
+          "WATCH D",
+          "fit 4"
+        ]
+      },
+      {
+        "brand": "Vivo (via Vivo Health)",
+        "devices": [
+          "Vivo WATCH GT"
+        ]
+      },
+      {
+        "brand": "HONOR",
+        "devices": [
+          "HONOR Band 11 Standard Edition",
+          "11 Pro"
+        ]
+      },
+      {
+        "brand": "Other",
+        "devices": [
+          "Only some supported devices are listed above",
+          "Devices that support standard Bluetooth heart-rate broadcasting can be used"
+        ]
+      }
+    ],
+    "theoreticalGroups": [
+      {
+        "brand": "Buttplug / Intiface",
+        "devices": [
+          "[https://buttplug.io/stpihkal/](https://buttplug.io/stpihkal/)"
+        ]
+      },
+      {
+        "brand": "Supported in code; awaiting more feedback",
+        "devices": []
+      },
+      {
+        "brand": "Ganjue Hezi: Purple Moon, Taro Bobo (紫月、芋泥啵啵)",
+        "devices": []
+      },
+      {
+        "brand": "Lucky Bag (福袋); QINGNAN 9 / 16 / 17 / 18 / 19",
+        "devices": []
+      },
+      {
+        "brand": "Xiangyao: Supao, Handou (速泡、含豆)",
+        "devices": []
+      },
+      {
+        "brand": "UEROS U-WEAREGG、UEROS U-WEAREGGS、UEROS U-NEXUS、UEROS U-CLAW、UEROS U-SADDLE、UEROS",
+        "devices": []
+      },
+      {
+        "brand": "MONEU: Zhuiyin (追音)",
+        "devices": []
+      },
+      {
+        "brand": "VIOTEC V217、VIOTEC V232",
+        "devices": []
+      },
+      {
+        "brand": "GALAKU B235",
+        "devices": []
+      },
+      {
+        "brand": "Other devices from the brands listed above",
+        "devices": [
+          "Reports of working devices are welcome"
+        ]
+      }
+    ]
+  }
+}
